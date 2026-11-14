@@ -8,7 +8,6 @@ end
 set -e fish_command_not_found
 
 #fetch
-fetch
 
 # Atuin (history)
 atuin init fish | source

@@ -1,584 +1,206 @@
 {
-  "/bin/fish": [
-    null,
-    null,
-    null,
-    1786457809
-  ],
   "/usr/bin/dbus-daemon": [
     null,
     null,
     null,
-    1786457809
+    1789102199
   ],
   "/usr/bin/wireplumber": [
     null,
     null,
     null,
-    1786457809
+    1789102199
   ],
   "/usr/bin/pipewire": [
     null,
     null,
     null,
-    1786457809
-  ],
-  "/usr/sbin/nmclimonitor": [
-    null,
-    null,
-    null,
-    1786267420
+    1789102199
   ],
   "/usr/bin/gnome-keyring-daemon": [
     null,
     null,
     null,
-    1786457809
-  ],
-  "c/windows/system32/services.exe": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "c/windows/system32/winedevice.exe": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "c/windows/system32/svchost.exe": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "c/windows/system32/plugplay.exe": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "c/windows/system32/rpcss.exe": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "c/program files (x86)/microsoft/edgeupdate/microsoftedgeupdate.exe": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/usr/bin/speech-dispatcher": [
-    null,
-    null,
-    null,
-    1786451406
-  ],
-  "c/windows/system32/explorer.exe": [
-    null,
-    null,
-    null,
-    1786266505
-  ],
-  "c/windows/system32/conhost.exe": [
-    null,
-    null,
-    null,
-    1786266505
-  ],
-  "z/home/lostfromlight/applications/reaper/plugins/reaper_host64.exe": [
-    null,
-    null,
-    null,
-    1786156744
-  ],
-  "/usr/bin/dunst": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "/usr/sbin/sh": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_32/steam-runtime/usr/libexec/steam-runtime-tools-0/srt-logger": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_32/steam": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/home/lostfromlight/.local/share/steam/steamrt64/pv-runtime/steam-runtime-steamrt/pressure-vessel/libexec/steam-runtime-tools-0/srt-bwrap": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "./steamwebhelper": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_64/steamwebhelper": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/proc/self/exe": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/bin/sh/usr/sbin/xdg-openhttps//cdn.discordapp.com/attachments/1511359187031035956/1533676577165152397/audio_processing_lab.ipynb?ex=6a73fe1e&is=6a72ac9e&hm=221ece7bf59f42de3053aca963c9d4511a1f3872c2191f3dd25c1bad4735b085&": [
-    null,
-    null,
-    null,
-    1785936721
-  ],
-  "nvim/home/lostfromlight/downloads/audio_processing_lab.ipynb": [
-    null,
-    null,
-    null,
-    1785936756
-  ],
-  "/bin/sh": [
-    null,
-    null,
-    null,
-    1786457809
-  ],
-  "/usr/sbin/mmsggettagsedp-1": [
-    null,
-    null,
-    null,
-    1786030016
-  ],
-  "/bin/bash/home/lostfromlight/.config/endcord/media-player.sh/run/user/1000/endcord/1534945384840036423_rn_image_picker_lib_temp_33d3b3b4-6477-47d8-9f07-1668ee1a6291.jpgimg": [
-    null,
-    null,
-    null,
-    1786030031
-  ],
-  "/usr/bin/imv-wayland/run/user/1000/endcord/1534945384840036423_rn_image_picker_lib_temp_33d3b3b4-6477-47d8-9f07-1668ee1a6291.jpg": [
-    null,
-    null,
-    null,
-    1786030031
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_32/../ubuntu12_64/vulkandriverquery": [
-    null,
-    null,
-    null,
-    1786031586
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/steamlinuxruntime_sniper/pressure-vessel/bin/pressure-vessel-wrap": [
-    null,
-    null,
-    null,
-    1786031596
-  ],
-  "python3/home/lostfromlight/.local/share/steam/compatibilitytools.d/ge-proton10-34/protonrun/home/lostfromlight/.local/share/steam/ubuntu12_32/../bin/d3ddriverquery64.exe": [
-    null,
-    null,
-    null,
-    1786031601
-  ],
-  "/home/lostfromlight/.local/share/steam/compatibilitytools.d/ge-proton10-34/files/bin/wine64c/windows/system32/steam.exe": [
-    null,
-    null,
-    null,
-    1786031601
-  ],
-  "/home/lostfromlight/.local/share/steam/compatibilitytools.d/ge-proton10-34/files/bin/wineserver": [
-    null,
-    null,
-    null,
-    1786031601
-  ],
-  "c/windows/system32/wineboot.exe": [
-    null,
-    null,
-    null,
-    1786031601
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_32/reapersteamlaunchappid=3490568899": [
-    null,
-    null,
-    null,
-    1786031662
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/steamlinuxruntime_sniper/pressure-vessel/libexec/steam-runtime-tools-0/x86_64-linux-gnu-capsule-capture-libs": [
-    null,
-    null,
-    null,
-    1786031662
-  ],
-  "python3/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/protonwaitforexitandrun/home/lostfromlight/.steam/steam/steamapps/compatdata/3490568899/pfx/drive_c/users/steamuser/saved games/sekiro": [
-    null,
-    null,
-    null,
-    1786031667
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/files/bin/wine64c/windows/system32/steam.exe": [
-    null,
-    null,
-    null,
-    1786031667
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/files/bin/wineserver": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "c/windows/system32/tabtip.exe": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "c/users/steamuser/saved games/sekiro": [
-    null,
-    null,
-    null,
-    1786031672
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_32/gameoverlayui": [
-    null,
-    null,
-    null,
-    1786031672
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/steamlinuxruntime_sniper/pressure-vessel/libexec/steam-runtime-tools-0/srt-bwrap": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_32/reapersteamlaunchappid=3334793406": [
-    null,
-    null,
-    null,
-    1786032542
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/steamlinuxruntime_sniper/pressure-vessel/libexec/steam-runtime-tools-0/i386-linux-gnu-capsule-capture-libs": [
-    null,
-    null,
-    null,
-    1786032542
-  ],
-  "python3/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/protonwaitforexitandrun/home/lostfromlight/.steam/steam/steamapps/compatdata/3334793406/pfx/drive_c/users/steamuser/saved games/spider-man remastered/spider-man.exe": [
-    null,
-    null,
-    null,
-    1786032547
-  ],
-  "c/users/steamuser/saved games/spider-man remastered/spider-man.exe": [
-    null,
-    null,
-    null,
-    1786032552
-  ],
-  "c/users/steamuser/saved games/spider-man remastered//crs-handler.exe": [
-    null,
-    null,
-    null,
-    1786032552
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-roi6y0zbzw/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-vgvb5bztys/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "/usr/sbin/qbittorrentmagnet?xt=urnbtihc9d3921bf7017490c74d546c3d0fd6f1e0694422&dn=cyberpunk+2077%3a+ultimate+edition+%28v2.3+%2b+all+dlcs+%2b+bonus+content+%2b+redmod%2c+multi19%29+%5bfitgirl+repack%2c+selective+download+-+from+55.7+gb%5d&tr=udp%3a%2f%2fopentor.net%3a6969&tr=udp%3a%2f%2ftracker.torrent.eu.org%3a451%2fannounce&tr=udp%3a%2f%2ftracker.theoks.net%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.ccp.ovh%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=udp%3a%2f%2fopen.stealth.si%3a80%2fannounce&tr=https%3a%2f%2ftracker.tamersunion.org%3a443%2fannounce&tr=udp%3a%2f%2fexplodie.org%3a6969%2fannounce&tr=http%3a%2f%2ftracker.bt4g.com%3a2095%2fannounce&tr=udp%3a%2f%2fbt2.archive.org%3a6969%2fannounce&tr=udp%3a%2f%2fbt1.archive.org%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.filemail.com%3a6969%2fannounce&tr=udp%3a%2f%2ftracker1.bt.moack.co.kr%3a80%2fannounce&tr=udp%3a%2f%2ftracker.opentrackr.org%3a1337%2fannounce&tr=http%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2fopentracker.i2p.rocks%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.internetwarriors.net%3a1337%2fannounce&tr=udp%3a%2f%2ftracker.leechers-paradise.org%3a6969%2fannounce&tr=udp%3a%2f%2fcoppersurfer.tk%3a6969%2fannounce&tr=udp%3a%2f%2ftracker.zer0day.to%3a1337%2fannounce": [
-    null,
-    null,
-    null,
-    1786169036
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-atcs86cjrp/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-einlb48hme/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786176872
-  ],
-  "nvim/home/lostfromlight/reaper media/mydoom/project details.txt": [
-    null,
-    null,
-    null,
-    1786168982
-  ],
-  "mpv/home/lostfromlight/.local/state/ark/sec/8daf54a70daff21d599e5eb232feb893.mp4": [
-    null,
-    null,
-    null,
-    1786169781
-  ],
-  "python3/home/lostfromlight/dotfiles/scripts/bluetooth.py": [
-    null,
-    null,
-    null,
-    1786169941
-  ],
-  "cmd/cc/users/steamuser/appdata/local/temp/is-s0ier.tmp/work/fgpack2.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "c/users/steamuser/appdata/local/temp/is-s0ier.tmp/work/fgpack2.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "c/users/steamuser/appdata/local/temp/is-s0ier.tmp/work/x.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/files/bin/winecmd/cc/users/steamuser/appdata/local/temp/is-s0ier.tmp/work/fgpack2.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/files/bin/winec/users/steamuser/appdata/local/temp/is-s0ier.tmp/work/x.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/files/bin/wine64c/users/steamuser/appdata/local/temp/is-s0ier.tmp/work/fgpack2.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "/home/lostfromlight/.local/share/steam/ubuntu12_32/reapersteamlaunchappid=3439885818": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "python3/home/lostfromlight/.local/share/steam/steamapps/common/proton 9.0 (beta)/protonwaitforexitandrun/home/lostfromlight/games/cyberpunk 2077 [fitgirl repack]/setup.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "c/windows/system32/steam.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "z/home/lostfromlight/games/cyberpunk 2077 [fitgirl repack]/setup.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "c/users/steamuser/appdata/local/temp/is-bvrkp.tmp/setup.tmp/sl5=$1007c,6805693,140800,z/home/lostfromlight/games/cyberpunk 2077 [fitgirl repack]/setup.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "c/windows/system32/winemenubuilder.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "c/windows/system32/cmd.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "c/users/steamuser/appdata/local/temp/is-s0ier.tmp/work/run.exe": [
-    null,
-    null,
-    null,
-    1786176877
-  ],
-  "z/home/lostfromlight/games/cyberpunk 2077 [fitgirl repack]/md5/quicksfv.exemd5/fitgirl-bins.md5": [
-    null,
-    null,
-    null,
-    1786266510
-  ],
-  "/bin/sh/usr/sbin/xdg-openhttps//cdn.discordapp.com/attachments/1511359797675692242/1534920991136940152/project_requirements_1.docx?ex=6a792dd1&is=6a77dc51&hm=fbfe25121999191674203d33c0b9295ce82fcb0615c701e83a88a673735334c6&": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-mmmafawigv/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786267420
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-es9nftpkjf/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786267425
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-vehinpcoav/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786267425
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-38ybnpf94e/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786267425
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-jqbsdqgnkz/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786267425
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-whrc2ozwlh/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786267425
-  ],
-  "/usr/bin/niri": [
-    null,
-    null,
-    null,
-    1786457809
-  ],
-  "dbus-run-session/usr/bin/niri": [
-    null,
-    null,
-    null,
-    1786457809
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-yq8baoj2jd/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786457809
-  ],
-  "/usr/bin/gsr-kms-server/tmp/.gsr-kms-socket-3ultdkflj2/dev/dri/card0": [
-    null,
-    null,
-    null,
-    1786457809
-  ],
-  "nvim/var/tmp/nirimfxlib7t.desktop": [
-    null,
-    null,
-    null,
-    1786451411
-  ],
-  "/usr/sbin/wl-copy": [
-    null,
-    null,
-    null,
-    1786451411
-  ],
-  "/bin/bash/home/lostfromlight/.config/endcord/media-player.sh/run/user/1000/endcord/1536713835552051241_image.pngimg": [
-    null,
-    null,
-    null,
-    1786451541
-  ],
-  "/usr/bin/imv-wayland/run/user/1000/endcord/1536713835552051241_image.png": [
-    null,
-    null,
-    null,
-    1786451541
+    1789102199
   ],
   "/home/lostfromlight/applications/zen/zen": [
     null,
     null,
     null,
-    1786457809
+    1789025848
   ],
-  "nvim/home/lostfromlight/.local/share/applications/userapp-zen-pl6yt3.desktop": [
+  "okular/home/lostfromlight/lost/academia/network comms/cs-syllabus.pdf": [
     null,
     null,
     null,
-    1786453481
+    1789025848
   ],
-  "/bin/sh/usr/sbin/xdg-settingssetdefault-web-browseruserapp-zen-pl6yt3.desktop": [
+  "/usr/bin/ly": [
     null,
     null,
     null,
-    1786453661
+    1789102199
   ],
-  "/bin/sh/usr/sbin/xdg-openhttps//portal.tu.edu.np/downloads/resultreport12_2026_08_03_20_00_00.pdf": [
+  "/bin/fish": [
     null,
     null,
     null,
-    1786453831
+    1789102199
   ],
-  "/home/lostfromlight/applications/zen/zenhttps//portal.tu.edu.np/downloads/resultreport12_2026_08_03_20_00_00.pdf": [
+  "nvim/home/lostfromlight/lost/academia/frontpage/front.tex": [
     null,
     null,
     null,
-    1786453831
+    1788581902
   ],
-  "gitclonehttps//github.com/areofyl/fetch.git": [
+  "/usr/sbin/sh": [
     null,
     null,
     null,
-    1786454517
+    1788581912
   ],
-  "./fetch": [
+  "perl/usr/sbin/latexmk": [
     null,
     null,
     null,
-    1786454592
+    1788581912
   ],
-  "nvim/home/lostfromlight/dotfiles/fetch/.config/fetch/config": [
+  "nvim/home/lostfromlight/lost/academia/frontpage/front_page.tex": [
     null,
     null,
     null,
-    1786454947
+    1788582102
   ],
-  "nvim/home/lostfromlight/dotfiles/endcord/.config/endcord/themes/legacy.ini": [
+  "/bin/sh/usr/sbin/xdg-openhttps//cdn.discordapp.com/attachments/1514809896434929776/1545643472587980870/lab_2_amplitude_modulation_demodulation.pdf?ex=6a9ce428&is=6a9b92a8&hm=2f214dcf88df986820c767f622ea82e7dcc5ffaaa1a65f7bea93d554caf71ad6&": [
     null,
     null,
     null,
-    1786457814
+    1788582157
+  ],
+  "/bin/sh/usr/sbin/xdg-mimequerydefaultx-scheme-handler/https": [
+    null,
+    null,
+    null,
+    1788582157
+  ],
+  "/bin/sh": [
+    null,
+    null,
+    null,
+    1788598824
+  ],
+  "zathura/home/lostfromlight/main.pdf": [
+    null,
+    null,
+    null,
+    1788582207
+  ],
+  "zathura/home/lostfromlight/lab_2_cs.pdf": [
+    null,
+    null,
+    null,
+    1788583283
+  ],
+  "/usr/sbin/starshipprompt": [
+    null,
+    null,
+    null,
+    1788583723
+  ],
+  "zathura/home/lostfromlight/lab_1_cs.pdf": [
+    null,
+    null,
+    null,
+    1788583773
+  ],
+  "zathura/home/lostfromlight/lost/academia/network comms/5 sharma s (2017) analog and digital communication systems": [
+    null,
+    null,
+    null,
+    1789025848
+  ],
+  "nvim/home/lostfromlight/lost/academia/network comms/lab reports/lab3/main.tex": [
+    null,
+    null,
+    null,
+    1788588227
+  ],
+  "nvim/var/tmp/themehatikga8.lua": [
+    null,
+    null,
+    null,
+    1788599079
+  ],
+  "nvim/home/lostfromlight/dotfiles/awesome/.config/awesome/volume_osd.lua": [
+    null,
+    null,
+    null,
+    1788599149
+  ],
+  "/usr/sbin/stylua": [
+    null,
+    null,
+    null,
+    1788599719
+  ],
+  "/usr/sbin/git": [
+    null,
+    null,
+    null,
+    1788600139
+  ],
+  "/usr/bin/nvim": [
+    null,
+    null,
+    null,
+    1788600314
+  ],
+  "/usr/sbin/sshgit@github.comgit-receive-pack 'naman-adhikari/void_dots.git'": [
+    null,
+    null,
+    null,
+    1788600324
+  ],
+  "/bin/bash/home/lostfromlight/.config/endcord/media-player.sh/run/user/1000/endcord/1545739859736666232_vol_shi.mp4video": [
+    null,
+    null,
+    null,
+    1788603514
+  ],
+  "mpv/run/user/1000/endcord/1545739859736666232_vol_shi.mp4": [
+    null,
+    null,
+    null,
+    1788603514
+  ],
+  "/bin/bash/home/lostfromlight/.config/awesome/clipboard-watch.sh": [
+    null,
+    null,
+    null,
+    1789102199
+  ],
+  "/usr/bin/kwalletd6": [
+    null,
+    null,
+    null,
+    1789025848
+  ],
+  "/usr/bin/ksecretd": [
+    null,
+    null,
+    null,
+    1789025848
+  ],
+  "/bin/bash/home/lostfromlight/.config/endcord/media-player.sh/run/user/1000/endcord/1547851648171376700_eb551808-af14-4423-a705-400a6d066beb.jpgimg": [
+    null,
+    null,
+    null,
+    1789108621
+  ],
+  "/usr/bin/imv-x11/run/user/1000/endcord/1547851648171376700_eb551808-af14-4423-a705-400a6d066beb.jpg": [
+    null,
+    null,
+    null,
+    1789108621
   ]
 }

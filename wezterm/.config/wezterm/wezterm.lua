@@ -9,6 +9,7 @@ local config = {}
 if wezterm.config_builder then
 	config = wezterm.config_builder()
 end
+-- auto selection copy
 
 -- ============================================================
 -- PERFORMANCE
@@ -116,6 +117,35 @@ config.colors = {
 }
 
 -- ============================================================
+-- COPY LAST COMMAND + OUTPUT
+-- ============================================================
+
+local function copy_last_command(window, pane)
+	local inputs = pane:get_semantic_zones("Input")
+	local outputs = pane:get_semantic_zones("Output")
+
+	if #inputs == 0 then
+		window:toast_notification("WezTerm", "No command history found", nil, 2000)
+		return
+	end
+
+	-- Get the most recent command and its output
+	local command = pane:get_text_from_semantic_zone(inputs[#inputs])
+
+	local output = ""
+
+	if #outputs > 0 then
+		output = pane:get_text_from_semantic_zone(outputs[#outputs])
+	end
+
+	local text = command .. output
+
+	window:copy_to_clipboard(text, "Clipboard")
+
+	window:toast_notification("WezTerm", "Last command + output copied", nil, 2000)
+end
+
+-- ============================================================
 -- SHORTCUTS
 -- ============================================================
 
@@ -126,6 +156,19 @@ config.leader = {
 }
 
 config.keys = {
+	-- Copy last command + output
+	{
+		mods = "CTRL|SHIFT",
+		key = "z",
+		action = wezterm.action_callback(function(window, pane)
+			copy_last_command(window, pane)
+		end),
+	},
+	{
+		mods = "LEADER",
+		key = "r",
+		action = wezterm.action.RotatePanes("Clockwise"),
+	},
 	-- Tabs
 	{
 		mods = "LEADER",

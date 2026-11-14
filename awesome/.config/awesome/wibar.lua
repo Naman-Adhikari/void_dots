@@ -1,6 +1,7 @@
 local gears = require("gears")
 local awful = require("awful")
 local wibox = require("wibox")
+local bluetooth = require("bluetooth")
 
 ---------------------------------------------------------------------
 -- COLORS
@@ -144,6 +145,12 @@ local hdmi_menu = awful.menu({
 			"1920x1080, mirror",
 			function()
 				set_hdmi_layout("xrandr --output HDMI-1-0 --mode 1920x1080 --same-as eDP-1")
+			end,
+		},
+		{
+			"saz mon, left",
+			function()
+				set_hdmi_layout("xrandr --output HDMI-1-0 --auto --left-of eDP-1")
 			end,
 		},
 	},
@@ -440,6 +447,19 @@ local function setup(s)
 	local date_module = module(margin(date, 9, 9, 4, 4), module_bg)
 
 	-----------------------------------------------------------------
+	-- BLUETOOTH MODULE
+	-----------------------------------------------------------------
+
+	local bluetooth_widget = bluetooth.create({
+		bg = module_bg,
+		fg = fg,
+		active_bg = active_bg,
+		active_fg = active_fg,
+	})
+
+	local bluetooth_module = module(margin(bluetooth_widget, 7, 7, 3, 3), module_bg)
+
+	-----------------------------------------------------------------
 	-- BATTERY MODULE
 	-----------------------------------------------------------------
 
@@ -543,6 +563,8 @@ local function setup(s)
 			margin(power_module, 3, 3, 2, 2),
 
 			margin(hdmi_module, 3, 3, 2, 2),
+
+			margin(bluetooth_module, 3, 3, 2, 2),
 
 			margin(systray_module, 3, 3, 2, 2),
 

@@ -6,29 +6,29 @@
         "channel_id": "1320881498848497755",
         "summaries": [
           {
-            "message_id": "1530915649985974403",
-            "topic": "Context Inserting Bool()",
-            "description": "Discussion about context inserting a builtin bool() call and overriding it."
+            "message_id": "1541726146830274591",
+            "topic": "X86 CPUs",
+            "description": "Discussion about the lack of 16gb neo and desire for another x86 processor."
           },
           {
-            "message_id": "1530929641781596360",
-            "topic": "Typed Languages",
-            "description": "Discussion about types in Elixir and their impact on language development."
+            "message_id": "1545571036546728027",
+            "topic": "Brodie's Late Arrival",
+            "description": "Brodie was late for a meeting, but he's here now."
           },
           {
-            "message_id": "1534941806469578863",
-            "topic": "Migration to Hanna.cloud",
-            "description": "Discussion about migration to Hanna.cloud and its punchy but fun people."
+            "message_id": "1545575782133399662",
+            "topic": "Rooting for Bun",
+            "description": "Conversation about rooting for bun and amazing moments."
           },
           {
-            "message_id": "1535051603382640663",
-            "topic": "Github CI Outage",
-            "description": "CI has been down for 5 hours, causing frustration and delay."
+            "message_id": "1545576387728113795",
+            "topic": "Amazing Graphics",
+            "description": "Conversation about cool graphics and sharing links."
           },
           {
-            "message_id": "1536667295345025084",
-            "topic": "GitHub Issue",
-            "description": "Troubleshooting a weird issue with GitHub and page navigations timeout. Possible solution: Azure cloud migration."
+            "message_id": "1547321266145464350",
+            "topic": "Cleaning Code",
+            "description": "The Mackabu stopped adding features and started cleaning up code."
           }
         ]
       },
@@ -36,29 +36,29 @@
         "channel_id": "1387937495047475291",
         "summaries": [
           {
-            "message_id": "1528786972930216026",
-            "topic": "Hackintosh Reviving Project",
-            "description": "Discussion about a project to revive Hackintosh and its potential benefits."
+            "message_id": "1541826304737812611",
+            "topic": "Safari Snappier",
+            "description": "Aldus PageMaker announces a new feature in Safari that will make it snappier."
           },
           {
-            "message_id": "1528786972930216026",
-            "topic": "Hackintosh Reviving Project",
-            "description": "Discussion about a project to revive Hackintosh and its potential impact on the economy."
+            "message_id": "1541866135215935548",
+            "topic": "Mac Mini Bow",
+            "description": "Discussion about a Mac mini bow and its performance"
           },
           {
-            "message_id": "1536670068266635356",
-            "topic": "Vibe Code and MacOS",
-            "description": "Discussion about Vibe Code and macOS guest in UTM."
+            "message_id": "1545704113172516876",
+            "topic": "Plugging Monitor",
+            "description": "Discussion about plugging a monitor and not replacing the battery."
           },
           {
-            "message_id": "1536731210917748816",
-            "topic": "Safari Icon Redesign",
-            "description": "Discussion about the redesign of the safari icon and its impact on users."
+            "message_id": "1547841611294056500",
+            "topic": "Duo 2 Expansion",
+            "description": "Discussion about the execution on the Duo and waiting for a sequel."
           },
           {
-            "message_id": "1536731393613107240",
-            "topic": "Loupe Redesign",
-            "description": "Discussion about the redesign of the loupe and its functionality on macOS beta."
+            "message_id": "1547755422780489758",
+            "topic": "Apple Store Display Models",
+            "description": "Discussion about display models in Apple stores and the anticipation for future products."
           }
         ]
       },
@@ -69,27 +69,17 @@
             "message_id": "1518395324148875487",
             "topic": "Forgejo and Global Runners",
             "description": "Discussion about Forgejo and global runners, including ezpz and autonice."
+          },
+          {
+            "message_id": "1537220458699817080",
+            "topic": "New KVM Installed",
+            "description": "nxc installs a new KVM and attaches it to tailscale. It's PoE, so no need for another power cable."
           }
         ]
       },
       {
         "channel_id": "1387937279393136724",
         "summaries": [
-          {
-            "message_id": "1519031624153698494",
-            "topic": "Learning Nix",
-            "description": "Discussion about learning Nix and resources for beginners."
-          },
-          {
-            "message_id": "1522364249400414268",
-            "topic": "Tightness Issues",
-            "description": "Discussion about getting throttled by ISP or GitHub, needing VPN to even make it to buildPhase."
-          },
-          {
-            "message_id": "1522349101629440000",
-            "topic": "Tilt and VPN",
-            "description": "Discussion about getting throttled by ISP or GitHub, needing a VPN to even make it to buildPhase."
-          },
           {
             "message_id": "1528935245611663520",
             "topic": "Rainy Weather",
@@ -99,6 +89,21 @@
             "message_id": "1528935363043786892",
             "topic": "Rainy Weather",
             "description": "Conversation about rain and weather"
+          },
+          {
+            "message_id": "1537395256906227733",
+            "topic": "Rain and Nixcon",
+            "description": "Discussion about rain and attending Nixcon."
+          },
+          {
+            "message_id": "1538992188946514060",
+            "topic": "Become a Maintainer in Nixpkgs",
+            "description": "Learn how to become a maintainer in Nixpkgs and the challenges of maintaining packages in Nixpkgs."
+          },
+          {
+            "message_id": "1541778748041330730",
+            "topic": "Seeking a Friend",
+            "description": "Conversation about finding someone and wondering where they are."
           }
         ]
       },
@@ -136,16 +141,6 @@
         "channel_id": "1436781097416654939",
         "summaries": [
           {
-            "message_id": "1530767054112555009",
-            "topic": "Rain and Technology",
-            "description": "Discussion about rain, technology, and e-mail, e-bike, and e-ink."
-          },
-          {
-            "message_id": "1530767054112555009",
-            "topic": "Rain and e-mail",
-            "description": "Discussion about rain, e-mail, e-bike, and e-ink."
-          },
-          {
             "message_id": "1526206583040639016",
             "topic": "Rain and e-mail",
             "description": "Discussion about rain, e-mail, e-bike, and e-ink."
@@ -159,6 +154,16 @@
             "message_id": "1534850886264819824",
             "topic": "Misanthropic rename",
             "description": "Discussion about renaming Misanthropic to Misanthropic."
+          },
+          {
+            "message_id": "1536972245086244954",
+            "topic": "Luna's Upgrade",
+            "description": "Updated default model to GPT 5.6 Luna and unlimited text chats for free users."
+          },
+          {
+            "message_id": "1545508276601360528",
+            "topic": "Daybreak Routes",
+            "description": "Astra routes through Daybreak, chewing through tokens like crazy. Fable spawned 10 opus agents. Rewrote agents.md."
           }
         ]
       },
@@ -206,9 +211,29 @@
         "channel_id": "1005603569711452192",
         "summaries": [
           {
-            "message_id": "1534199617363644478",
-            "topic": "Change in triple-click selects",
-            "description": "Discussion about a change in how triple-click selects words in 1.3.1."
+            "message_id": "1545677591719968798",
+            "topic": "Implementing Ptyxis",
+            "description": "Discussion about implementing Ptyxis and its functionality in a clean room."
+          },
+          {
+            "message_id": "1545677591719968798",
+            "topic": "Implementing Ptyxis",
+            "description": "Discussion about implementing Ptyxis and its functionality in a clean room."
+          },
+          {
+            "message_id": "1545696321564835980",
+            "topic": "Rainy Weather",
+            "description": "A conversation about rain and weather."
+          },
+          {
+            "message_id": "1545696321564835980",
+            "topic": "Rainy Weather",
+            "description": "A conversation about rain and weather."
+          },
+          {
+            "message_id": "1545696321564835980",
+            "topic": "Rainy Weather",
+            "description": "A conversation about rain and weather."
           }
         ]
       }

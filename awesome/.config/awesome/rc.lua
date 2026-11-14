@@ -35,7 +35,7 @@ awful.spawn.with_shell("pipewire")
 awful.spawn.with_shell("picom -b")
 awful.spawn.with_shell("~/.config/awesome/clipboard-watch.sh")
 awful.spawn.with_shell("synclient TapButton1=1 TapButton2=0 TapButton3=2")
-awful.spawn.with_shell("xmodmap -e 'clear Lock' -e 'keycode 66 = r R'")
+--awful.spawn.with_shell("xmodmap -e 'clear Lock' -e 'keycode 66 = r R'")
 -------------------------------------------------------------------
 
 awful.spawn("xset r rate 200 35")
@@ -78,7 +78,7 @@ end
 -- THEME / VARIABLES
 -------------------------------------------------------------------
 
-beautiful.init(gears.filesystem.get_configuration_dir() .. "themes/elric/theme.lua")
+beautiful.init(gears.filesystem.get_configuration_dir() .. "themes/my/theme.lua")
 
 beautiful.font = "JetBrainsMono Nerd Font 9"
 
