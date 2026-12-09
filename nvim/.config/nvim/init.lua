@@ -36,6 +36,9 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 	end,
 })
 
+-- for audio recording
+require("audio_recorder").setup()
+
 --config for text folding
 vim.opt.foldmethod = "expr"
 vim.opt.foldexpr = "v:lua.vim.treesitter.foldexpr()"

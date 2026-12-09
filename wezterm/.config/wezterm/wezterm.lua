@@ -1,34 +1,12 @@
 -- ============================================================
--- WEZTERM // MONOCHROME CONFIGURATION
+-- WEZTERM // MONOCHROME MEGASTRUCTURE
 -- ============================================================
 
 local wezterm = require("wezterm")
-
-local config = {}
-
-if wezterm.config_builder then
-	config = wezterm.config_builder()
-end
--- auto selection copy
+local config = wezterm.config_builder and wezterm.config_builder() or {}
 
 -- ============================================================
--- PERFORMANCE
--- ============================================================
-
-config.max_fps = 240
-config.animation_fps = 240
-
--- ============================================================
--- WINDOW
--- ============================================================
-
-config.font_size = 14
-config.window_decorations = "RESIZE"
-config.enable_scroll_bar = false
-config.window_close_confirmation = "NeverPrompt"
-
--- ============================================================
--- MONOCHROME COLOR PALETTE
+-- PALETTE
 -- ============================================================
 
 local palette = {
@@ -42,9 +20,49 @@ local palette = {
 	text = "#d0d0d0",
 	gray = "#999999",
 	muted = "#555555",
-
 	black = "#090909",
+
+	selection_bg = "#eeeeee",
+	selection_fg = "#090909",
 }
+
+-- ============================================================
+-- PERFORMANCE
+-- ============================================================
+
+config.max_fps = 240
+config.animation_fps = 60
+
+-- ============================================================
+-- WINDOW
+-- ============================================================
+
+config.font_size = 14
+config.window_decorations = "RESIZE"
+config.enable_scroll_bar = false
+config.window_close_confirmation = "NeverPrompt"
+
+config.window_background_opacity = 1.0
+
+config.text_background_opacity = 0.12
+
+-- ============================================================
+-- BACKGROUND IMAGE
+-- ============================================================
+
+config.window_background_image = "/home/lostfromlight/dotfiles/wezterm/.config/wezterm/bg.png"
+
+config.window_background_image_hsb = {
+	hue = 1.0,
+	saturation = 1.0,
+	brightness = 0.35,
+}
+
+config.window_background_opacity = 1.0
+config.text_background_opacity = 0.12
+-- ============================================================
+-- COLORS
+-- ============================================================
 
 config.colors = {
 	foreground = palette.text,
@@ -54,10 +72,11 @@ config.colors = {
 	cursor_fg = palette.black,
 	cursor_border = palette.white,
 
-	selection_bg = "#444444",
-	selection_fg = palette.white,
+	-- Bright selection
+	selection_bg = palette.selection_bg,
+	selection_fg = palette.selection_fg,
 
-	-- ANSI colors
+	-- ANSI
 	ansi = {
 		"#090909",
 		"#777777",
@@ -69,7 +88,7 @@ config.colors = {
 		"#d0d0d0",
 	},
 
-	-- Bright ANSI colors
+	-- Bright ANSI
 	brights = {
 		"#555555",
 		"#999999",
@@ -81,7 +100,6 @@ config.colors = {
 		"#eeeeee",
 	},
 
-	-- Split pane borders
 	split = palette.border,
 
 	-- Tab bar
@@ -129,7 +147,6 @@ local function copy_last_command(window, pane)
 		return
 	end
 
-	-- Get the most recent command and its output
 	local command = pane:get_text_from_semantic_zone(inputs[#inputs])
 
 	local output = ""
@@ -138,15 +155,13 @@ local function copy_last_command(window, pane)
 		output = pane:get_text_from_semantic_zone(outputs[#outputs])
 	end
 
-	local text = command .. output
-
-	window:copy_to_clipboard(text, "Clipboard")
+	window:copy_to_clipboard(command .. output, "Clipboard")
 
 	window:toast_notification("WezTerm", "Last command + output copied", nil, 2000)
 end
 
 -- ============================================================
--- SHORTCUTS
+-- LEADER
 -- ============================================================
 
 config.leader = {
@@ -155,20 +170,38 @@ config.leader = {
 	timeout_milliseconds = 2000,
 }
 
+-- ============================================================
+-- KEYBINDINGS
+-- ============================================================
+
 config.keys = {
-	-- Copy last command + output
+	-- Copy command + output
 	{
 		mods = "CTRL|SHIFT",
 		key = "z",
-		action = wezterm.action_callback(function(window, pane)
-			copy_last_command(window, pane)
-		end),
+		action = wezterm.action_callback(copy_last_command),
 	},
+	-- Rename workspace
+	{
+		key = "$",
+		mods = "CTRL|SHIFT",
+		action = wezterm.action.PromptInputLine({
+			description = "Enter new workspace name",
+			action = wezterm.action_callback(function(window, pane, line)
+				if line then
+					wezterm.mux.rename_workspace(wezterm.mux.get_active_workspace(), line)
+				end
+			end),
+		}),
+	},
+
+	-- Rotate panes
 	{
 		mods = "LEADER",
 		key = "r",
 		action = wezterm.action.RotatePanes("Clockwise"),
 	},
+
 	-- Tabs
 	{
 		mods = "LEADER",
@@ -278,7 +311,7 @@ config.use_fancy_tab_bar = false
 config.tab_and_split_indices_are_zero_based = true
 config.tab_max_width = 28
 
-local function tab_title(tab_info)
+local function tab_title(tab)
 	local title = tab_info.tab_title
 
 	if title and #title > 0 then
@@ -296,7 +329,7 @@ end
 
 wezterm.on("format-tab-title", function(tab, tabs, panes, cfg, hover, max_width)
 	local index = string.format("%02d", tab.tab_index)
-	local title = tab_title(tab)
+	local title = tab_title(tab_info)
 
 	local marker = tab.is_active and "◈" or "◇"
 
@@ -374,5 +407,13 @@ wezterm.on("update-status", function(window, pane)
 		window:set_right_status("")
 	end
 end)
+
+-- ============================================================
+-- SESSION MANAGEMENT
+-- ============================================================
+
+local sessions = wezterm.plugin.require("https://github.com/abidibo/wezterm-sessions")
+
+sessions.apply_to_config(config)
 
 return config

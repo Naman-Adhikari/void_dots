@@ -18,6 +18,9 @@ zoxide init fish | source
 # Direnv (environment)
 #direnv hook fish | source
 
+# For Typo
+typo init fish | source
+
 # Starship prompt
 starship init fish | source
 function __reload_theme --on-signal USR1

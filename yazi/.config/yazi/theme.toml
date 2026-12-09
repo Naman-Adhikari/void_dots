@@ -1,88 +1,99 @@
+
 [mgr]
-cwd = { fg = "#d0d0d0" }
-hovered         = { fg = "#080808", bg = "#b8b8b8" }
-preview_hovered = { fg = "#080808", bg = "#8f8f8f" }
-find_keyword    = { fg = "#080808", bg = "#d0d0d0", bold = true }
-find_position   = { fg = "#d0d0d0", bold = true }
-marker_copied   = { fg = "#b8b8b8", bg = "#b8b8b8" }
-marker_cut      = { fg = "#4a0f0f", bg = "#4a0f0f" }
-marker_selected = { fg = "#8f8f8f", bg = "#8f8f8f" }
-tab_active      = { fg = "#080808", bg = "#b8b8b8", bold = true }
-tab_inactive    = { fg = "#606060", bg = "#161616" }
+cwd             = { fg = "#eeeeee", bold = true }
+find_keyword    = { fg = "#111111", bg = "#e5e5e5", bold = true }
+find_position   = { fg = "#ffffff", bold = true }
+
+marker_copied   = { fg = "#ffffff", bg = "#777777" }
+marker_cut      = { fg = "#ffffff", bg = "#555555" }
+marker_selected = { fg = "#ffffff", bg = "#666666" }
+
+tab_active      = { fg = "#101010", bg = "#e5e5e5", bold = true }
+tab_inactive    = { fg = "#777777", bg = "#191919" }
+
 border_symbol   = "│"
-border_style    = { fg = "#383838" }
+border_style    = { fg = "#303030" }
 
 [status]
 separator_open  = ""
 separator_close = ""
-progress_label  = { fg = "#d0d0d0", bold = true }
-progress_normal = { fg = "#8f8f8f", bg = "#161616" }
-progress_error  = { fg = "#4a0f0f", bg = "#161616" }
+
+progress_label  = { fg = "#eeeeee", bold = true }
+progress_normal = { fg = "#b0b0b0", bg = "#222222" }
+progress_error  = { fg = "#ffffff", bg = "#444444" }
 
 [select]
-border   = { fg = "#8f8f8f" }
-active   = { fg = "#b8b8b8", bold = true }
-inactive = {}
+border   = { fg = "#777777" }
+active   = { fg = "#ffffff", bold = true }
+inactive = { fg = "#777777" }
 
 [input]
-border   = { fg = "#8f8f8f" }
-title    = {}
-value    = {}
+border   = { fg = "#777777" }
+title    = { fg = "#cccccc", bold = true }
+value    = { fg = "#eeeeee" }
 selected = { reversed = true }
 
 [completion]
 border   = { fg = "#383838" }
-active   = { bg = "#202020" }
-inactive = {}
+active   = { fg = "#ffffff", bg = "#303030" }
+inactive = { fg = "#888888" }
 
 [icon]
 conds = [
-    { if = "dir", text = "", fg = "#b8b8b8" },
-    { if = "file", text = "", fg = "#b8b8b8" },
+    { if = "dir",  text = "", fg = "#e0e0e0" },
+    { if = "file", text = "", fg = "#aaaaaa" },
 ]
 
 dirs = [
-    { name = "Desktop",   text = "", fg = "#b8b8b8" },
-    { name = "Documents", text = "", fg = "#b8b8b8" },
-    { name = "Downloads", text = "", fg = "#b8b8b8" },
-    { name = "Public",    text = "", fg = "#b8b8b8" },
-    { name = "Pictures",  text = "", fg = "#b8b8b8" },
-    { name = "Music",     text = "", fg = "#b8b8b8" },
-    { name = "Videos",    text = "", fg = "#b8b8b8" },
+    { name = "Desktop",   text = "", fg = "#eeeeee" },
+    { name = "Documents", text = "", fg = "#dddddd" },
+    { name = "Downloads", text = "", fg = "#ffffff" },
+    { name = "Public",    text = "", fg = "#aaaaaa" },
+    { name = "Pictures",  text = "", fg = "#dddddd" },
+    { name = "Music",     text = "", fg = "#aaaaaa" },
+    { name = "Videos",    text = "", fg = "#eeeeee" },
 ]
 
 [tasks]
 border  = { fg = "#383838" }
-title   = { fg = "#b8b8b8", bold = true }
-hovered = { fg = "#080808", bg = "#b8b8b8" }
+title   = { fg = "#eeeeee", bold = true }
+hovered = { fg = "#ffffff", bg = "#414141", bold = true }
 
 [which]
 cols            = 3
-mask            = { bg = "#080808" }
-cand            = { fg = "#b8b8b8" }
-rest            = { fg = "#606060" }
-desc            = { fg = "#d0d0d0" }
-separator       = " ➜ "
-separator_style = { fg = "#383838" }
+mask            = { bg = "#101010" }
+cand            = { fg = "#eeeeee", bold = true }
+rest            = { fg = "#777777" }
+desc            = { fg = "#bbbbbb" }
+separator       = " 󰁔 "
+separator_style = { fg = "#666666" }
 
 [help]
-on      = { fg = "#d0d0d0" }
-exec    = { fg = "#b8b8b8" }
-desc    = { fg = "#d0d0d0" }
-hovered = { bg = "#202020", bold = true }
-footer  = { fg = "#080808", bg = "#b8b8b8" }
+on      = { fg = "#eeeeee" }
+exec    = { fg = "#ffffff", bold = true }
+desc    = { fg = "#999999" }
+hovered = { fg = "#ffffff", bg = "#303030", bold = true }
+footer  = { fg = "#111111", bg = "#dddddd" }
 
 [filetype]
 rules = [
-    { mime = "image/*",          fg = "#d0d0d0" },
-    { mime = "video/*",          fg = "#8f8f8f" },
-    { mime = "audio/*",          fg = "#b8b8b8" },
-    { mime = "application/pdf",  fg = "#d0d0d0" },
-    { mime = "application/json", fg = "#b8b8b8" },
-    { mime = "*/javascript",     fg = "#b8b8b8" },
-    { mime = "*/python",         fg = "#8f8f8f" },
-    { mime = "*/html",           fg = "#d0d0d0" },
-    { mime = "*/css",            fg = "#b8b8b8" },
-    { url = "*/",                fg = "#686868", bold = true },
-    { url = "*",                 fg = "#b8b8b8" },
+    { mime = "image/*",          fg = "#eeeeee" },
+    { mime = "video/*",          fg = "#aaaaaa" },
+    { mime = "audio/*",          fg = "#cccccc" },
+    { mime = "application/pdf",  fg = "#ffffff" },
+    { mime = "application/json", fg = "#dddddd" },
+    { mime = "*/javascript",     fg = "#cccccc" },
+    { mime = "*/python",         fg = "#aaaaaa" },
+    { mime = "*/html",           fg = "#eeeeee" },
+    { mime = "*/css",            fg = "#cccccc" },
+
+    { url = "*/", fg = "#706e6e", bold = true },
+    { url = "*",  fg = "#bbbbbb" },
 ]
+
+[indicator]
+parent  = { fg = "#ffffff", bg = "#8a8888", bold = true, reversed = false }
+current = { fg = "#ffffff", bg = "#ffffff", bold = true, reversed = false }
+preview = { fg = "#ffffff", bg = "#303030", bold = true, reversed = false }
+
+padding = { open = " ", close = " " }

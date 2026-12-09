@@ -28,7 +28,10 @@ wallpaper_dir = themedir .. "/wallpapers"
 
 -- Available wallpapers
 local wallpapers = {
-	wallpaper_dir .. "/asdfas.png",
+	wallpaper_dir .. "/wisp1.png",
+	wallpaper_dir .. "/wisp2.png",
+	wallpaper_dir .. "/wisp3.png",
+	wallpaper_dir .. "/xvii.png",
 	wallpaper_dir .. "/cynic.png",
 	wallpaper_dir .. "/kyrr.png",
 	wallpaper_dir .. "/solus.png",

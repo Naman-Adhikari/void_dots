@@ -2,8 +2,9 @@ return {
 	"echaya/neowiki.nvim",
 	opts = {
 		wiki_dirs = {
-			{ name = "Work", path = "~/wiki/work" },
+			{ name = "Academia", path = "~/Lost/Academia/Notes" },
 			{ name = "Personal", path = "~/wiki/personal" },
+			{ name = "Work", path = "~/wiki/work" },
 		},
 	},
 	keys = {

@@ -81,8 +81,7 @@ local function trim_segment(filepath, callback)
 
 	vim.fn.delete(temp)
 
-	-- First check duration so recordings shorter than 0.5s
-	-- are not accidentally reduced to silence.
+	-- Determine the recording duration first.
 
 	local duration
 
@@ -109,13 +108,16 @@ local function trim_segment(filepath, callback)
 					return
 				end
 
-				if duration <= TRIM_DURATION then
-					callback(true, "Recording shorter than trim duration; kept original.")
+				-- Protect recordings that are too short.
+				-- Both ends require a total of 1 second.
+
+				if duration <= (TRIM_DURATION * 2) then
+					callback(true, "Recording too short to trim; kept original.")
 					return
 				end
 
-				-- Reverse audio, remove first 0.5 seconds,
-				-- then reverse again to remove the END.
+				-- Remove the first 0.5 seconds,
+				-- then reverse and remove the original last 0.5 seconds.
 
 				vim.fn.jobstart({
 					"ffmpeg",
@@ -125,7 +127,7 @@ local function trim_segment(filepath, callback)
 					"-i",
 					filepath,
 					"-af",
-					"areverse,atrim=start=0.5,areverse",
+					"atrim=start=0.8,areverse,atrim=start=0.5,areverse",
 					"-c:a",
 					"pcm_s16le",
 					temp,
@@ -136,7 +138,7 @@ local function trim_segment(filepath, callback)
 								local result = vim.fn.rename(temp, filepath)
 
 								if result == 0 then
-									callback(true, "Trimmed final 0.5 seconds.")
+									callback(true, "Trimmed first and last 0.5 seconds.")
 								else
 									vim.fn.delete(temp)
 									callback(false, "Could not replace original recording.")
@@ -169,6 +171,7 @@ function M.start()
 	end
 
 	local project = get_project()
+
 	if not project then
 		return
 	end
@@ -203,7 +206,8 @@ function M.start()
 				state.job = nil
 				state.pid = nil
 
-				-- Check that a usable WAV was actually created.
+				-- Check that a usable WAV was created.
+
 				if vim.fn.getfsize(filepath) <= 44 then
 					state.filepath = nil
 					state.stopping = false
@@ -213,6 +217,7 @@ function M.start()
 				end
 
 				-- Keep the recorder busy until trimming finishes.
+
 				state.processing = true
 
 				trim_segment(filepath, function(success, message)
@@ -259,6 +264,7 @@ function M.stop()
 	state.stopping = true
 
 	-- SIGINT allows pw-record to finalize its WAV file.
+
 	local ok, result = pcall(uv.kill, state.pid, 2)
 
 	if not ok or result == nil or result == false then
@@ -276,9 +282,9 @@ end
 
 local function get_segments(directory)
 	local files = vim.fn.globpath(directory, "*.wav", false, true)
+	local segments = {}
 
 	-- Only include numbered recording segments.
-	local segments = {}
 
 	for _, file in ipairs(files) do
 		if vim.fn.fnamemodify(file, ":t"):match("^%d+%.wav$") then
@@ -286,7 +292,7 @@ local function get_segments(directory)
 		end
 	end
 
-	table.sort(files and segments or {}, function(a, b)
+	table.sort(segments, function(a, b)
 		local na = tonumber(vim.fn.fnamemodify(a, ":t"):match("^(%d+)")) or 0
 
 		local nb = tonumber(vim.fn.fnamemodify(b, ":t"):match("^(%d+)")) or 0
@@ -295,6 +301,39 @@ local function get_segments(directory)
 	end)
 
 	return segments
+end
+
+-- --------------------------------------------------
+-- Delete last recorded segment
+-- --------------------------------------------------
+
+function M.delete_last()
+	if state.job or state.processing then
+		notify("Stop recording and wait for processing to finish.", vim.log.levels.WARN)
+		return
+	end
+
+	local project = get_project()
+
+	if not project then
+		return
+	end
+
+	local files = get_segments(project.segments)
+
+	if #files == 0 then
+		notify("No recording segments to delete.", vim.log.levels.WARN)
+		return
+	end
+
+	local last = files[#files]
+	local filename = vim.fn.fnamemodify(last, ":t")
+
+	if vim.fn.delete(last) == 0 then
+		notify("Deleted recording segment: " .. filename)
+	else
+		notify("Could not delete " .. filename, vim.log.levels.ERROR)
+	end
 end
 
 -- --------------------------------------------------
@@ -313,6 +352,7 @@ function M.finalize()
 	end
 
 	local project = get_project()
+
 	if not project then
 		return
 	end
@@ -377,6 +417,7 @@ function M.play()
 	end
 
 	local project = get_project()
+
 	if not project then
 		return
 	end
@@ -416,6 +457,7 @@ end
 
 function M.open_directory()
 	local project = get_project()
+
 	if not project then
 		return
 	end
@@ -469,6 +511,7 @@ function M.setup()
 		{ "<leader>rf", M.finalize, "Merge voice recordings" },
 		{ "<leader>rp", M.play, "Play final voice recording" },
 		{ "<leader>rx", M.open_directory, "Open recording directory" },
+		{ "<leader>rd", M.delete_last, "Delete last recording segment" },
 	}
 
 	for _, key in ipairs(keys) do
